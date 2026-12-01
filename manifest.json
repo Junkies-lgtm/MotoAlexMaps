@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-11-24T15:01:52.958694+00:00",
+  "generated_at": "2026-12-01T22:54:50.825669+00:00",
   "rd5": {
     "E5_N45": {
-      "version": "2026-11-24",
-      "size_bytes": 253790312,
-      "sha256": "1b3e97e819fc8f3a4e9e7ff2b2c77bad2a1a9bc1cd58f0cf49350c8a1410f9bf"
+      "version": "2026-12-01",
+      "size_bytes": 254025247,
+      "sha256": "f13f42ce4fa9182fdddc3e7d449012816e605a4f3a1ace2b77fd46b0887e01fd"
     },
     "E5_N50": {
-      "version": "2026-11-24",
-      "size_bytes": 182996494,
-      "sha256": "951a32456e237f55ccb83f32cccae793f9b0076a923d01e9710933546b436971"
+      "version": "2026-12-01",
+      "size_bytes": 183094016,
+      "sha256": "e1ae6688a3c1d74bfdf54e7cd9c7117f073ba297ecca7bfb51bdac5459383fba"
     },
     "E5_N55": {
-      "version": "2026-11-24",
-      "size_bytes": 33841151,
-      "sha256": "b826c133f35436e0a3c80a30408a543ff7a5621183f3c4e1bf9c2a68d2b69aae"
+      "version": "2026-12-01",
+      "size_bytes": 33861260,
+      "sha256": "9d23dd4cddd21782fd5f8c96a0adcbde44af9a9a713388128a41d950b9626919"
     },
     "E10_N45": {
-      "version": "2026-11-24",
-      "size_bytes": 199729897,
-      "sha256": "c0df6284d04290e91e0478625584f34c64c31b61c81b13b1c6405499bf07e5f9"
+      "version": "2026-12-01",
+      "size_bytes": 199852953,
+      "sha256": "2aebe432b90e5f99b545ff418d268847eae23fe19e6fe0015c1b7e74f6585e3b"
     },
     "E10_N50": {
-      "version": "2026-11-24",
-      "size_bytes": 125555952,
-      "sha256": "02468509fbf8c8aa4ff016f1de8c32cfc19cea82bc4915dca2e9795b60da3bc5"
+      "version": "2026-12-01",
+      "size_bytes": 125649016,
+      "sha256": "a8f61389ec760898e2a492eef4072264028b2b4c8abf609ce3873c933852b0f7"
     },
     "E15_N50": {
-      "version": "2026-11-24",
-      "size_bytes": 90783111,
-      "sha256": "8619a9e09a8b3418ea16883ad48c46b330c109ae80efe0e58af531c5138daddd"
+      "version": "2026-12-01",
+      "size_bytes": 90868105,
+      "sha256": "990ea237ff0c19662239c41a946ec800bc723183da736b0b9ce66c73f27363d9"
     }
   },
   "blitzer": {
